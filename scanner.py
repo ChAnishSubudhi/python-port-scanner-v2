@@ -21,7 +21,9 @@ COMMON_SERVICES = {
     443: "HTTPS",
     3306: "MySQL",
     5432: "PostgreSQL",
+    8000: "HTTP",
     8080: "HTTP-Proxy"
+
 }
 
 def scan_port(target, port):
@@ -119,4 +121,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
 
